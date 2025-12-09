@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { useTheme } from "@/components/ThemeProvider";
-import { Menu, Moon, Sun, X } from "lucide-react";
+import { Menu, Moon, Sun, X, Zap } from "lucide-react";
 
 const navLinks = [
   { label: "Solution", href: "#solution" },
@@ -39,9 +39,9 @@ export default function Navigation() {
   return (
     <nav
       data-testid="navigation"
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
-          ? "bg-background/80 backdrop-blur-xl border-b border-border"
+          ? "bg-background/90 backdrop-blur-xl border-b border-primary/20"
           : "bg-transparent"
       }`}
     >
@@ -49,13 +49,13 @@ export default function Navigation() {
         <div className="flex items-center justify-between h-16 gap-4">
           <a
             href="#"
-            className="flex items-center gap-2 flex-shrink-0"
+            className="flex items-center gap-2 flex-shrink-0 group"
             data-testid="link-logo"
           >
-            <div className="w-8 h-8 rounded-md bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-sm">B</span>
+            <div className="w-9 h-9 rounded-md bg-primary flex items-center justify-center glow-primary transition-all duration-300 group-hover:scale-105">
+              <Zap className="w-5 h-5 text-primary-foreground" />
             </div>
-            <span className="font-semibold text-xl tracking-tight">BYOND</span>
+            <span className="font-bold text-xl tracking-tight glow-text">BYOND</span>
           </a>
 
           <div className="hidden lg:flex items-center gap-1 flex-wrap">
@@ -63,7 +63,7 @@ export default function Navigation() {
               <button
                 key={link.label}
                 onClick={() => scrollToSection(link.href)}
-                className="px-3 py-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
+                className="px-3 py-2 text-sm text-muted-foreground hover:text-primary transition-all duration-300 hover:glow-text"
                 data-testid={`link-nav-${link.label.toLowerCase().replace(/\s+/g, "-")}`}
               >
                 {link.label}
@@ -87,7 +87,7 @@ export default function Navigation() {
             </Button>
 
             <Button
-              className="hidden sm:inline-flex"
+              className="hidden sm:inline-flex glow-primary"
               data-testid="button-book-demo"
             >
               Book a Demo
@@ -99,10 +99,10 @@ export default function Navigation() {
                   <Menu className="h-5 w-5" />
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right" className="w-[300px] p-0">
-                <div className="flex flex-col h-full">
-                  <div className="flex items-center justify-between p-4 border-b border-border">
-                    <span className="font-semibold">Menu</span>
+              <SheetContent side="right" className="w-[300px] p-0 border-l border-primary/30">
+                <div className="flex flex-col h-full retro-gradient">
+                  <div className="flex items-center justify-between p-4 border-b border-primary/20">
+                    <span className="font-semibold glow-text">Menu</span>
                     <Button
                       size="icon"
                       variant="ghost"
@@ -116,15 +116,15 @@ export default function Navigation() {
                       <button
                         key={link.label}
                         onClick={() => scrollToSection(link.href)}
-                        className="px-4 py-3 text-left text-sm rounded-md hover-elevate active-elevate-2"
+                        className="px-4 py-3 text-left text-sm rounded-md hover:bg-primary/10 hover:text-primary transition-all duration-300"
                         data-testid={`link-mobile-${link.label.toLowerCase().replace(/\s+/g, "-")}`}
                       >
                         {link.label}
                       </button>
                     ))}
                   </div>
-                  <div className="mt-auto p-4 border-t border-border">
-                    <Button className="w-full" data-testid="button-mobile-demo">
+                  <div className="mt-auto p-4 border-t border-primary/20">
+                    <Button className="w-full glow-primary" data-testid="button-mobile-demo">
                       Book a Demo
                     </Button>
                   </div>

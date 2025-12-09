@@ -2,47 +2,49 @@
 @tailwind components;
 @tailwind utilities;
 
-/* LIGHT MODE */
+/* LIGHT MODE - Retro theme */
 :root {
   --button-outline: rgba(0,0,0, .10);
   --badge-outline: rgba(0,0,0, .05);
   --opaque-button-border-intensity: -8;
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
-  --background: 0 0% 100%;
-  --foreground: 0 0% 9%;
-  --border: 0 0% 91%;
-  --card: 0 0% 98%;
-  --card-foreground: 0 0% 9%;
-  --card-border: 0 0% 94%;
-  --sidebar: 0 0% 96%;
-  --sidebar-foreground: 0 0% 9%;
-  --sidebar-border: 0 0% 92%;
-  --sidebar-primary: 195 91% 38%;
-  --sidebar-primary-foreground: 0 0% 98%;
-  --sidebar-accent: 0 0% 92%;
-  --sidebar-accent-foreground: 0 0% 9%;
-  --sidebar-ring: 195 91% 38%;
-  --popover: 0 0% 94%;
-  --popover-foreground: 0 0% 9%;
-  --popover-border: 0 0% 90%;
-  --primary: 195 91% 38%;
-  --primary-foreground: 0 0% 98%;
-  --secondary: 0 0% 90%;
-  --secondary-foreground: 0 0% 9%;
-  --muted: 210 6% 88%;
-  --muted-foreground: 0 0% 30%;
-  --accent: 195 15% 92%;
-  --accent-foreground: 0 0% 9%;
+  --background: 240 10% 96%;
+  --foreground: 240 10% 10%;
+  --border: 280 30% 85%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 10%;
+  --card-border: 280 30% 88%;
+  --sidebar: 280 20% 94%;
+  --sidebar-foreground: 240 10% 10%;
+  --sidebar-border: 280 25% 88%;
+  --sidebar-primary: 280 100% 60%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 280 20% 90%;
+  --sidebar-accent-foreground: 240 10% 10%;
+  --sidebar-ring: 280 100% 60%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 240 10% 10%;
+  --popover-border: 280 30% 88%;
+  --primary: 280 100% 60%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 195 100% 50%;
+  --secondary-foreground: 240 10% 10%;
+  --muted: 280 15% 88%;
+  --muted-foreground: 240 10% 40%;
+  --accent: 195 80% 90%;
+  --accent-foreground: 240 10% 10%;
   --destructive: 0 84% 42%;
   --destructive-foreground: 0 0% 98%;
-  --input: 0 0% 80%;
-  --ring: 195 91% 38%;
-  --chart-1: 195 91% 35%;
-  --chart-2: 210 85% 42%;
-  --chart-3: 175 78% 38%;
-  --chart-4: 220 70% 45%;
-  --chart-5: 185 80% 40%;
+  --input: 280 20% 80%;
+  --ring: 280 100% 60%;
+  --chart-1: 280 100% 60%;
+  --chart-2: 195 100% 50%;
+  --chart-3: 320 100% 60%;
+  --chart-4: 180 100% 45%;
+  --chart-5: 260 100% 65%;
+  --glow-primary: 280 100% 60%;
+  --glow-secondary: 195 100% 50%;
   --font-sans: 'Inter', sans-serif;
   --font-serif: 'Lora', serif;
   --font-mono: 'JetBrains Mono', monospace;
@@ -93,40 +95,42 @@
   --opaque-button-border-intensity: 9;
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
-  --background: 220 6% 8%;
+  --background: 260 20% 6%;
   --foreground: 0 0% 98%;
-  --border: 220 5% 18%;
-  --card: 220 5% 10%;
+  --border: 280 30% 20%;
+  --card: 260 20% 10%;
   --card-foreground: 0 0% 98%;
-  --card-border: 220 4% 13%;
-  --sidebar: 220 5% 12%;
+  --card-border: 280 30% 18%;
+  --sidebar: 260 20% 8%;
   --sidebar-foreground: 0 0% 98%;
-  --sidebar-border: 220 4% 15%;
-  --sidebar-primary: 195 91% 48%;
-  --sidebar-primary-foreground: 0 0% 98%;
-  --sidebar-accent: 220 4% 16%;
+  --sidebar-border: 280 25% 15%;
+  --sidebar-primary: 280 100% 65%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 280 30% 18%;
   --sidebar-accent-foreground: 0 0% 98%;
-  --sidebar-ring: 195 91% 48%;
-  --popover: 220 5% 14%;
+  --sidebar-ring: 280 100% 65%;
+  --popover: 260 20% 12%;
   --popover-foreground: 0 0% 98%;
-  --popover-border: 220 4% 17%;
-  --primary: 195 91% 42%;
-  --primary-foreground: 0 0% 98%;
-  --secondary: 220 5% 18%;
-  --secondary-foreground: 0 0% 98%;
-  --muted: 210 8% 20%;
-  --muted-foreground: 0 0% 75%;
-  --accent: 195 12% 18%;
+  --popover-border: 280 30% 20%;
+  --primary: 280 100% 65%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 195 100% 55%;
+  --secondary-foreground: 260 20% 6%;
+  --muted: 280 15% 18%;
+  --muted-foreground: 0 0% 70%;
+  --accent: 195 60% 20%;
   --accent-foreground: 0 0% 98%;
-  --destructive: 0 72% 38%;
+  --destructive: 0 72% 45%;
   --destructive-foreground: 0 0% 98%;
-  --input: 0 0% 25%;
-  --ring: 195 91% 48%;
-  --chart-1: 195 91% 65%;
-  --chart-2: 210 85% 68%;
-  --chart-3: 175 78% 62%;
-  --chart-4: 220 70% 70%;
-  --chart-5: 185 80% 65%;
+  --input: 280 20% 25%;
+  --ring: 280 100% 65%;
+  --chart-1: 280 100% 70%;
+  --chart-2: 195 100% 60%;
+  --chart-3: 320 100% 65%;
+  --chart-4: 180 100% 55%;
+  --chart-5: 260 100% 70%;
+  --glow-primary: 280 100% 65%;
+  --glow-secondary: 195 100% 55%;
   --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
   --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
   --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 1px 2px -1px hsl(0 0% 0% / 0.15);
@@ -173,6 +177,133 @@
   body {
     @apply font-sans antialiased bg-background text-foreground;
   }
+}
+
+/* Retro glow effects */
+.glow-primary {
+  box-shadow: 0 0 20px hsl(var(--primary) / 0.4), 0 0 40px hsl(var(--primary) / 0.2), 0 0 60px hsl(var(--primary) / 0.1);
+}
+
+.glow-secondary {
+  box-shadow: 0 0 20px hsl(var(--secondary) / 0.4), 0 0 40px hsl(var(--secondary) / 0.2), 0 0 60px hsl(var(--secondary) / 0.1);
+}
+
+.glow-text {
+  text-shadow: 0 0 10px hsl(var(--primary) / 0.5), 0 0 20px hsl(var(--primary) / 0.3), 0 0 30px hsl(var(--primary) / 0.2);
+}
+
+.glow-text-secondary {
+  text-shadow: 0 0 10px hsl(var(--secondary) / 0.5), 0 0 20px hsl(var(--secondary) / 0.3);
+}
+
+.edge-glow {
+  position: relative;
+}
+
+.edge-glow::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, hsl(var(--primary) / 0.6), hsl(var(--secondary) / 0.6));
+  z-index: -1;
+  filter: blur(8px);
+  opacity: 0.6;
+}
+
+.retro-grid {
+  background-image: 
+    linear-gradient(hsl(var(--primary) / 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--primary) / 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.retro-gradient {
+  background: linear-gradient(135deg, hsl(var(--primary) / 0.1) 0%, transparent 50%, hsl(var(--secondary) / 0.1) 100%);
+}
+
+/* Scroll animations */
+.scroll-animate {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-animate.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.scroll-animate-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-animate-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.scroll-animate-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-animate-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.scroll-zoom {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-zoom.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Stagger children animations */
+.stagger-children > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.stagger-children.visible > *:nth-child(1) { transition-delay: 0ms; opacity: 1; transform: translateY(0); }
+.stagger-children.visible > *:nth-child(2) { transition-delay: 100ms; opacity: 1; transform: translateY(0); }
+.stagger-children.visible > *:nth-child(3) { transition-delay: 200ms; opacity: 1; transform: translateY(0); }
+.stagger-children.visible > *:nth-child(4) { transition-delay: 300ms; opacity: 1; transform: translateY(0); }
+.stagger-children.visible > *:nth-child(5) { transition-delay: 400ms; opacity: 1; transform: translateY(0); }
+.stagger-children.visible > *:nth-child(6) { transition-delay: 500ms; opacity: 1; transform: translateY(0); }
+
+/* Neon border animation */
+@keyframes neon-pulse {
+  0%, 100% { box-shadow: 0 0 5px hsl(var(--primary) / 0.5), 0 0 10px hsl(var(--primary) / 0.3), 0 0 20px hsl(var(--primary) / 0.2); }
+  50% { box-shadow: 0 0 10px hsl(var(--primary) / 0.7), 0 0 20px hsl(var(--primary) / 0.5), 0 0 40px hsl(var(--primary) / 0.3); }
+}
+
+.neon-pulse {
+  animation: neon-pulse 2s ease-in-out infinite;
+}
+
+/* Scanline effect */
+.scanlines::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    hsl(var(--primary) / 0.03) 2px,
+    hsl(var(--primary) / 0.03) 4px
+  );
+  pointer-events: none;
 }
 
 /**
