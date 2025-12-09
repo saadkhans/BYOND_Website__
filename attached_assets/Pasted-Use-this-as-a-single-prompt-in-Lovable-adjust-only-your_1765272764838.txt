@@ -1,0 +1,120 @@
+Use this as a single prompt in Lovable; adjust only your logo/name and copy.
+
+***
+
+Design a modern marketing website for **BYOND – an autonomous retail solution** that visually and structurally competes with AiFi, Cloudpick, and Trigo in terms of clarity, credibility, and polish.[1][2][3]
+
+### Brand & overall feel
+- Overall tone: confident B2B SaaS, future‑of‑retail, but approachable for non‑technical retail executives.  
+- Visual style: clean, spacious, high contrast, rounded corners, subtle glassmorphism; avoid anything overly “gamer” or too playful.  
+- Color: primary dark theme with deep charcoal background and bold accent color (e.g., electric blue or vivid teal) plus a **built‑in light/dark mode toggle** in the top right; remember both themes must feel fully designed, not an afterthought.  
+- Typography: modern sans‑serif with clear hierarchy; large, legible headings and comfortable line length.  
+- Imagery: use abstract 3D or isometric illustrations of autonomous stores, cameras, heatmaps, and shopping journeys instead of generic stock photos.[2][1]
+
+### Information architecture
+Structure the site like a serious B2B product:
+
+1. **Sticky top navigation bar** (visible on scroll):  
+   - Left: BYOND logo.  
+   - Center/right links: “Solution”, “How It Works”, “Use Cases”, “Benefits”, “Technology”, “Resources”, “About”, “Contact”.  
+   - Right side: “Book a Demo” primary button + **dark/light mode toggle**.
+
+2. **Hero section (above the fold)**  
+   - Full‑width hero with split layout:  
+     - Left:  
+       - Short, clear headline (placeholder: “Autonomous retail, ready for your store”).  
+       - Supporting subheadline that mentions 24/7 operation, no queues, and computer‑vision‑powered shopping (placeholder paragraph).  
+       - Two CTAs: primary “Book a Demo”, secondary “See Store in Action”.  
+       - Below CTAs: small text row with “Trusted by” placeholder logos for 3–5 retailers.  
+     - Right: animated visual mockup of an autonomous store: customers entering, picking items, and leaving with a simple animated flow line.  
+   - Add **smooth, organic hero animation**: elements gently float, parallax on mouse move, and fade in on initial load (no harsh or abrupt motion).
+
+3. **Problem / value section**  
+   - 3 columns describing key pains and outcomes with icons:  
+     - “Remove checkout lines” (placeholder text).  
+     - “Run 24/7 without extra staff” (placeholder text).  
+     - “Gain real‑time store intelligence” (placeholder text).[1][2]
+   - Each card has a **subtle hover animation**: scale up by 2–3%, shadow softens, icon animates slightly.
+
+4. **How it works (step‑by‑step)**  
+   - Horizontal 4‑step timeline with clear placeholders:  
+     - Step 1: “Enter” (QR, app, or card).  
+     - Step 2: “Shop” (shelf tracking with computer vision).  
+     - Step 3: “Walk out” (automatic checkout).  
+     - Step 4: “Operate & optimize” (analytics dashboard).  
+   - As users scroll to this section, **scroll‑triggered animations** reveal each step one by one from left to right with connecting lines that draw in organically.
+
+5. **Use cases section**  
+   - Grid or tabs for different environments: “Convenience Stores”, “Campuses”, “Petrol Stations”, “Residential Towers”, “Airports / Transit”.  
+   - When a user hovers or taps a use case card:  
+     - Background subtly shifts gradient.  
+     - A mini image or icon changes to an “active” state.  
+     - Short 1–2 line description and key metrics placeholder (e.g., “Reduce average visit time by X%”).[4][1]
+
+6. **Benefits & metrics section**  
+   - Two‑column layout:  
+     - Left: bullet list of business benefits (reduced labor cost, higher operating hours, fewer stock‑outs, increased basket size) with placeholder copy.  
+     - Right: KPI cards with bold numbers and labels (placeholders like “+X% revenue per sq. m.”, “−Y% shrinkage”, “Z min avg. visit time”).  
+   - Cards animate into view with **gentle upward motion and fade** as the section scrolls into view.
+
+7. **Technology section**  
+   - Layout similar to AiFi / Trigo: one side short explanation of the “vision AI engine” and sensor fusion, the other side a layered diagram placeholder (cameras → AI layer → store operations dashboard).[4][1]
+   - Include discrete badges/placeholders for “Data privacy”, “Security”, “Compliance” as pill‑shaped elements with hover tooltips.  
+   - Hover over the diagram nodes triggers small micro‑interactions (glow, connector line highlight, tooltip).
+
+8. **Social proof & customers**  
+   - Carousel or grid for: customer logos, short testimonials, quick stats about store deployments (all as placeholders).  
+   - Smooth horizontal scroll or slide‑in animation that pauses on hover.
+
+9. **Resources / FAQ preview**  
+   - Simple two‑column block previewing: whitepapers, case studies, FAQs.  
+   - Each resource card has a hover animation: icon rotates slightly, background lightens, and a small arrow appears.
+
+10. **Footer**  
+   - Multi‑column footer with links mirroring the navigation, plus social icons and contact info.  
+   - Subtle top border gradient that respects both light and dark modes.
+
+### Interaction & motion requirements
+
+- **Dark mode toggle**  
+  - Global theme system: all sections, buttons, cards, and text must have coherent colors in both themes.  
+  - Smooth animated transition (e.g., 250–400 ms) where background and text colors fade/shift instead of snapping.  
+- **Scroll animations**  
+  - Use scroll‑triggered animations for section entrances: fade/slide in from bottom, slight parallax on key visuals; motion must feel “organic” and slow‑easing (e.g., ease‑out curves).  
+  - No overwhelming or constant motion; each element should only animate once when it first appears.  
+- **Cursor hover states**  
+  - All interactive elements (buttons, cards, nav links, toggles) have clearly defined hover states: color shifts, shadows, underline or border changes.  
+  - Optional: a subtle custom cursor effect over the hero visual and use‑case cards (e.g., cursor halo or gradient trail at low opacity).  
+- **Animations performance**  
+  - Ensure animations remain smooth on modern laptops and mobile; prefer CSS transforms and opacity over heavy JS.  
+
+### Content placeholders
+
+Where real content is not known yet, insert **clear placeholder text labels** that are easy for a human to replace:
+
+- Hero headline, subheadline, and button text.  
+- Each section’s short description.  
+- Use‑case descriptions and KPI numbers.  
+- Testimonials, customer names, and logos.  
+- Resource titles (e.g., “Case Study: Campus Store”, “Whitepaper: Vision AI for Retail”).  
+
+Clearly label these as placeholders, for example: `[Hero headline placeholder: describe core value in 7–9 words]`.
+
+### Technical & UX details
+
+- Fully responsive: hero layout gracefully stacks on mobile, navigation collapses into a hamburger menu with a slide‑out panel and dark‑mode toggle inside.  
+- Prioritize accessibility: good contrast ratios in both modes, focus states for keyboard navigation, readable font sizes.  
+- Fast‑loading: optimize images and keep animation libraries lightweight.  
+- Include a persistent “Book a Demo” button in the sticky nav and a prominent CTA in the footer so there is always a clear next step, similar in prominence to competitors’ demo/contact CTAs.[2][1]
+
+[1](https://www.aifi.com)
+[2](https://www.cloudpick.ai/products-services/autonomous-store)
+[3](https://www.codecademy.com/article/lovable-ai-website-builder)
+[4](https://cloud.google.com/blog/topics/retail/google-cloud-and-trigo-help-retailers-scale-autonomous-stores)
+[5](https://docs.lovable.dev/prompting/prompting-one)
+[6](https://www.reddit.com/r/lovable/comments/1jwvp0r/i_tested_different_ais_to_write_prompts_for/)
+[7](https://lovableprompts.app)
+[8](https://lovable.dev/blog/2025-01-16-lovable-prompting-handbook)
+[9](https://www.lovable.club)
+[10](https://ontheway2019.thebase.in)
+[11](https://sa.linkedin.com/company/ontheway-sa)
