@@ -1,9 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Separator } from "@/components/ui/separator";
-import { ArrowRight, Mail, MapPin, Phone, Zap, Sparkles } from "lucide-react";
+import { ArrowRight, Mail, MapPin, Phone, Sparkles } from "lucide-react";
 import { SiLinkedin, SiX } from "react-icons/si";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import byondLogo from "@assets/byond_logo_transparent.png";
 
 const footerLinks = {
   product: [
@@ -96,9 +97,11 @@ export default function Footer() {
         <div className={`grid sm:grid-cols-2 lg:grid-cols-5 gap-8 mb-12 stagger-children ${isVisible ? "visible" : ""}`}>
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 rounded-md bg-primary flex items-center justify-center glow-primary">
-                <Zap className="w-5 h-5 text-primary-foreground" />
-              </div>
+              <img
+                src={byondLogo}
+                alt="BYOND"
+                className="h-10 w-auto"
+              />
               <span className="font-bold text-xl glow-text">BYOND</span>
             </div>
             <p className="text-muted-foreground text-sm mb-4 max-w-xs">
