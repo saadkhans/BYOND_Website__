@@ -1,59 +1,48 @@
 import { useState } from "react";
 import { Card } from "@/components/ui/card";
-import { Store, Building2, Briefcase, Dumbbell, Plane, Sparkles } from "lucide-react";
+import { Store, GraduationCap, Fuel, Building2, Plane, ArrowRight, Sparkles } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
-import storeIndoor from "@assets/Byond_Emporium_AI_Smart_Store_indoor_1765637779399.jpg";
-import storeOutdoor from "@assets/Byond_Oasis_-_AI_Smart_Store_outdoor_1765637779399.jpg";
-import smartFridge from "@assets/Byond_Express_Ai_Smart_Fridges.jpeg_1765637779399.jpg";
 
 const useCases = [
   {
-    id: "emporium",
+    id: "convenience",
     icon: Store,
-    title: "BYOND Emporium",
-    subtitle: "Indoor Smart Store",
-    description: "Full-scale autonomous retail stores for malls, commercial centers, and high-traffic indoor locations. Complete with smart shelving, AI cameras, and digital displays.",
-    metric: "24/7 operation with minimal staffing",
-    features: ["Full product range", "Climate controlled", "Premium experience"],
-    image: storeIndoor,
+    title: "Convenience Stores",
+    description: "24/7 micro-markets and neighborhood stores that never close. Our AI enables true round-the-clock operation, serving communities when they need it most—late nights, early mornings, holidays.",
+    metric: "Reduce average visit time by 65%",
+    features: ["Instant grab-and-go", "Late night operation", "Reduced shrinkage"],
   },
   {
-    id: "oasis",
+    id: "campus",
+    icon: GraduationCap,
+    title: "Campuses",
+    description: "University and corporate campus stores providing quick grab-and-go options for busy students and employees. Perfect for locations where speed and convenience are paramount.",
+    metric: "Increase basket size by 28%",
+    features: ["Student app integration", "Loyalty programs", "Dietary tracking"],
+  },
+  {
+    id: "petrol",
+    icon: Fuel,
+    title: "Petrol Stations",
+    description: "Forecourt retail that matches the speed of filling up. Customers can grab snacks and drinks without waiting in line, making the entire fuel stop faster and more convenient.",
+    metric: "Reduce staffing costs by 40%",
+    features: ["Quick transactions", "Fuel point integration", "Drive-off prevention"],
+  },
+  {
+    id: "residential",
     icon: Building2,
-    title: "BYOND Oasis",
-    subtitle: "Outdoor Smart Store",
-    description: "Standalone outdoor kiosks and container stores perfect for residential communities, public spaces, and outdoor venues. Weather-resistant and fully autonomous.",
-    metric: "Serve communities around the clock",
-    features: ["Weather-proof design", "Modular deployment", "Quick installation"],
-    image: storeOutdoor,
-  },
-  {
-    id: "express",
-    icon: Briefcase,
-    title: "BYOND Express",
-    subtitle: "AI Smart Fridges",
-    description: "Compact smart fridges for offices, gyms, hotels, and small spaces. Perfect for grab-and-go beverages and snacks with full AI tracking capabilities.",
-    metric: "Fuel. Focus. Perform.",
-    features: ["Compact footprint", "Easy placement", "Quick restock"],
-    image: smartFridge,
-  },
-  {
-    id: "fitness",
-    icon: Dumbbell,
-    title: "Fitness Centers",
-    description: "Deploy BYOND Express units in gyms and fitness centers. Athletes can grab protein shakes, energy drinks, and healthy snacks without leaving the facility.",
-    metric: "Perfect for health-conscious consumers",
-    features: ["Healthy options", "Post-workout convenience", "Member integration"],
-    image: smartFridge,
+    title: "Residential Towers",
+    description: "Building-integrated stores offering residents convenient access to essentials without leaving home. AI tracks preferences to ensure popular items are always stocked.",
+    metric: "Available 24/7, 365 days",
+    features: ["Resident-only access", "Subscription options", "Delivery integration"],
   },
   {
     id: "transit",
     icon: Plane,
     title: "Airports & Transit",
-    description: "High-traffic locations where speed matters most. Travelers can grab what they need without missing their flight or train.",
+    description: "High-traffic locations where speed matters most. Travelers can grab what they need and make their flight without the stress of long checkout lines.",
     metric: "Handle 3x more customers per hour",
-    features: ["High throughput", "Quick transactions", "Travel essentials"],
-    image: storeOutdoor,
+    features: ["Multi-currency", "Duty-free ready", "High throughput"],
   },
 ];
 
@@ -78,15 +67,15 @@ export default function UseCases() {
         >
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/30 mb-6">
             <Sparkles className="w-4 h-4 text-primary" />
-            <span className="text-sm font-medium text-primary">Our Solutions</span>
+            <span className="text-sm font-medium text-primary">Versatile Solutions</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
-            <span className="glow-text">BYOND</span>{" "}
-            <span className="text-primary glow-text">Product Range</span>
+            <span className="glow-text">Built for</span>{" "}
+            <span className="text-primary glow-text">Every Environment</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            From full-scale smart stores to compact smart fridges, we have the perfect 
-            autonomous retail solution for every space and need.
+            From busy transit hubs to quiet residential buildings, our autonomous AI 
+            solution adapts to any retail environment with precision.
           </p>
         </div>
 
@@ -112,9 +101,6 @@ export default function UseCases() {
                   <useCase.icon className="w-5 h-5" />
                 </div>
                 <h3 className="font-semibold text-sm">{useCase.title}</h3>
-                {useCase.subtitle && (
-                  <p className="text-xs text-muted-foreground">{useCase.subtitle}</p>
-                )}
               </Card>
             );
           })}
@@ -130,10 +116,7 @@ export default function UseCases() {
                 <div className="w-16 h-16 rounded-xl bg-primary/20 flex items-center justify-center mb-4 glow-primary">
                   <activeData.icon className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="text-2xl font-bold mb-1 glow-text">{activeData.title}</h3>
-                {activeData.subtitle && (
-                  <p className="text-sm text-secondary mb-3">{activeData.subtitle}</p>
-                )}
+                <h3 className="text-2xl font-bold mb-3 glow-text">{activeData.title}</h3>
                 <p className="text-muted-foreground mb-6 leading-relaxed">{activeData.description}</p>
                 
                 <div className="inline-flex items-center px-4 py-2 rounded-full bg-secondary/20 text-secondary text-sm font-medium mb-6 glow-secondary">
@@ -151,12 +134,14 @@ export default function UseCases() {
                   ))}
                 </div>
               </div>
-              <div className="rounded-xl overflow-hidden border-2 border-primary/30">
-                <img
-                  src={activeData.image}
-                  alt={activeData.title}
-                  className="w-full h-64 object-cover"
-                />
+              <div className="h-64 rounded-xl bg-gradient-to-br from-primary/10 to-secondary/10 border border-border/50 flex items-center justify-center relative overflow-hidden">
+                <div className="absolute inset-0 retro-grid opacity-30" />
+                <div className="text-center z-10">
+                  <activeData.icon className="w-16 h-16 text-primary/50 mx-auto mb-4" />
+                  <p className="text-muted-foreground text-sm">
+                    [Custom illustration for {activeData.title}]
+                  </p>
+                </div>
               </div>
             </div>
           </Card>

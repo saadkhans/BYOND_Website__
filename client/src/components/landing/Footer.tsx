@@ -1,15 +1,15 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Separator } from "@/components/ui/separator";
-import { ArrowRight, Mail, MapPin, Phone, Sparkles } from "lucide-react";
-import { SiLinkedin, SiX, SiInstagram } from "react-icons/si";
+import { ArrowRight, Mail, MapPin, Phone, Zap, Sparkles } from "lucide-react";
+import { SiLinkedin, SiX } from "react-icons/si";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const footerLinks = {
   product: [
-    { label: "BYOND Emporium", href: "#use-cases" },
-    { label: "BYOND Oasis", href: "#use-cases" },
-    { label: "BYOND Express", href: "#use-cases" },
+    { label: "Solution", href: "#solution" },
+    { label: "How It Works", href: "#how-it-works" },
+    { label: "Use Cases", href: "#use-cases" },
     { label: "Technology", href: "#technology" },
   ],
   company: [
@@ -20,7 +20,7 @@ const footerLinks = {
   ],
   resources: [
     { label: "Case Studies", href: "#resources" },
-    { label: "How It Works", href: "#how-it-works" },
+    { label: "Whitepapers", href: "#resources" },
     { label: "Blog", href: "#blog" },
     { label: "FAQ", href: "#faq" },
   ],
@@ -58,13 +58,13 @@ export default function Footer() {
               <span className="text-sm font-medium text-primary">Get Started Today</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              <span className="glow-text">Ready to Go</span>
+              <span className="glow-text">Ready to Transform</span>
               <br />
-              <span className="text-primary glow-text">BYOND Retail?</span>
+              <span className="text-primary glow-text">Your Retail Space?</span>
             </h2>
             <p className="text-muted-foreground mb-6 text-lg">
-              Book a personalized demo to see how BYOND's AI-powered smart stores 
-              can transform your retail operations.
+              Book a personalized demo to see how BYOND's AI-powered autonomous retail 
+              can revolutionize your stores.
             </p>
             <Button size="lg" className="glow-primary" data-testid="button-footer-demo">
               Book a Demo
@@ -75,7 +75,7 @@ export default function Footer() {
           <div className="bg-card/50 border border-border/50 rounded-xl p-6 backdrop-blur-sm">
             <h3 className="font-semibold mb-4">Stay Updated</h3>
             <p className="text-muted-foreground text-sm mb-4">
-              Get the latest insights on autonomous retail and BYOND updates.
+              Get the latest insights on AI-powered autonomous retail delivered to your inbox.
             </p>
             <div className="flex gap-2">
               <Input
@@ -96,33 +96,33 @@ export default function Footer() {
         <div className={`grid sm:grid-cols-2 lg:grid-cols-5 gap-8 mb-12 stagger-children ${isVisible ? "visible" : ""}`}>
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center glow-primary">
-                <span className="text-primary-foreground font-bold text-xl">B</span>
+              <div className="w-9 h-9 rounded-md bg-primary flex items-center justify-center glow-primary">
+                <Zap className="w-5 h-5 text-primary-foreground" />
               </div>
               <span className="font-bold text-xl glow-text">BYOND</span>
             </div>
             <p className="text-muted-foreground text-sm mb-4 max-w-xs">
-              The Smart Market. Walk in. Grab. Go. AI-powered autonomous retail 
-              solutions transforming how people shop.
+              AI-powered autonomous retail solutions that transform how people shop 
+              and how retailers operate. The future of retail is here.
             </p>
             <div className="space-y-2 text-sm text-muted-foreground">
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-primary" />
-                <span>Middle East & North Africa</span>
+                <span>[Office address placeholder]</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-primary" />
-                <span>contact@byond.store</span>
+                <span>contact@byond.com</span>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-primary" />
-                <span>Contact us for inquiries</span>
+                <span>[Phone number placeholder]</span>
               </div>
             </div>
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4">Products</h4>
+            <h4 className="font-semibold mb-4">Product</h4>
             <ul className="space-y-2">
               {footerLinks.product.map((link) => (
                 <li key={link.label}>
@@ -177,7 +177,7 @@ export default function Footer() {
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            2024 BYOND. All rights reserved. The Smart Market.
+            2024 BYOND. All rights reserved. Powered by AI.
           </p>
           <div className="flex items-center gap-4">
             <a
@@ -186,13 +186,6 @@ export default function Footer() {
               data-testid="link-social-linkedin"
             >
               <SiLinkedin className="w-5 h-5" />
-            </a>
-            <a
-              href="#"
-              className="w-10 h-10 rounded-lg bg-card/50 border border-border/50 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-all duration-300"
-              data-testid="link-social-instagram"
-            >
-              <SiInstagram className="w-5 h-5" />
             </a>
             <a
               href="#"

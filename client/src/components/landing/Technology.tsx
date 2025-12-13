@@ -1,4 +1,5 @@
 import { Card } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 import {
   Tooltip,
   TooltipContent,
@@ -6,40 +7,40 @@ import {
 } from "@/components/ui/tooltip";
 import { Camera, Cpu, Monitor, Shield, Lock, FileCheck, Sparkles, Layers, Zap } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
-import smartFridge from "@assets/Byond_Express_Ai_Smart_Fridges.jpeg_1765637779399.jpg";
-import storeIndoor from "@assets/Byond_Emporium_AI_Smart_Store_indoor_1765637779399.jpg";
+import retroVision from "@assets/generated_images/retro_ai_vision_scanning.png";
+import retroDashboard from "@assets/generated_images/retro_analytics_dashboard.png";
 
 const techLayers = [
   {
     icon: Camera,
     title: "Vision Layer",
-    description: "Multi-camera array with HD sensors captures every angle. AI-optimized placement ensures complete coverage of all shelves and products.",
-    detail: "Ceiling-mounted cameras with wide-angle views",
+    description: "Multi-camera array with 4K sensors captures every angle. AI-optimized placement ensures complete coverage with minimal hardware.",
+    detail: "Ceiling-mounted cameras with 180-degree views",
   },
   {
     icon: Cpu,
     title: "AI Processing Engine",
-    description: "Edge computing processes video streams locally in real-time. Deep learning models identify products, track customers, and process transactions.",
+    description: "Edge computing processes video streams locally in real-time. Deep learning models identify products, track customers, and detect anomalies.",
     detail: "Sub-100ms latency for instant recognition",
   },
   {
     icon: Monitor,
     title: "Operations Dashboard",
-    description: "Unified control center with real-time visibility into all store operations. Monitor inventory, sales, and customer flow from anywhere.",
+    description: "Unified control center with real-time visibility into all store operations. AI-generated insights and automated alerts keep you informed.",
     detail: "Mobile-ready with push notifications",
   },
 ];
 
 const securityBadges = [
-  { icon: Shield, label: "Data Privacy", tooltip: "Customer data encrypted and protected. Anonymous tracking ensures privacy while maintaining accuracy." },
-  { icon: Lock, label: "Security", tooltip: "End-to-end encryption and secure infrastructure. Regular security audits and penetration testing." },
-  { icon: FileCheck, label: "Compliance", tooltip: "Full regulatory compliance for payment processing and data handling across all operating regions." },
+  { icon: Shield, label: "Data Privacy", tooltip: "GDPR and CCPA compliant. Customer data encrypted at rest and in transit. Anonymous tracking available." },
+  { icon: Lock, label: "Security", tooltip: "SOC 2 Type II certified. End-to-end encryption. Regular penetration testing and security audits." },
+  { icon: FileCheck, label: "Compliance", tooltip: "PCI DSS Level 1 certified for payment processing. Full audit trails for regulatory compliance." },
 ];
 
 const aiFeatures = [
-  { icon: Sparkles, title: "Product Recognition", description: "AI trained on thousands of SKUs with continuous learning" },
-  { icon: Layers, title: "Multi-Object Tracking", description: "Simultaneous tracking of multiple customers and items" },
-  { icon: Zap, title: "Real-Time Processing", description: "Instant transaction processing as you shop" },
+  { icon: Sparkles, title: "Product Recognition", description: "Trained on 10M+ SKUs with continuous learning" },
+  { icon: Layers, title: "Multi-Object Tracking", description: "Simultaneous tracking of 100+ customers" },
+  { icon: Zap, title: "Real-Time Inference", description: "GPU-accelerated edge processing" },
 ];
 
 export default function Technology() {
@@ -65,12 +66,12 @@ export default function Technology() {
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
             <span className="glow-text">Powered by</span>{" "}
-            <span className="text-primary glow-text">AI Vision Technology</span>
+            <span className="text-primary glow-text">Advanced Vision AI</span>
           </h2>
           <p className="text-muted-foreground max-w-3xl mx-auto text-lg">
-            BYOND's proprietary computer vision engine combines advanced sensors, 
+            Our proprietary computer vision engine combines multi-sensor fusion, 
             deep learning algorithms, and real-time edge processing to deliver 
-            seamless autonomous shopping experiences.
+            industry-leading accuracy and reliability.
           </p>
         </div>
 
@@ -94,9 +95,9 @@ export default function Technology() {
             </div>
 
             <p className="text-muted-foreground mb-6 leading-relaxed">
-              Our system continuously learns and improves, adapting to your store's 
-              unique layout and product mix. The AI ensures accurate tracking while 
-              maintaining customer privacy and data security.
+              The system continuously learns and improves, adapting to your store's 
+              unique layout and product mix while maintaining sub-second response times. 
+              Our neural networks are trained on millions of real-world retail interactions.
             </p>
 
             <div className="flex flex-wrap gap-3">
@@ -151,17 +152,11 @@ export default function Technology() {
         </div>
 
         <div className={`grid md:grid-cols-2 gap-6 scroll-zoom ${isVisible ? "visible" : ""}`}>
-          <div className="relative rounded-xl overflow-hidden border-2 border-primary/30">
-            <img src={storeIndoor} alt="BYOND Emporium Interior" className="w-full h-auto" />
-            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-background/90 to-transparent p-4">
-              <p className="text-sm font-medium text-center">Advanced Camera Systems</p>
-            </div>
+          <div className="relative rounded-xl overflow-hidden border border-primary/30">
+            <img src={retroVision} alt="AI Vision System" className="w-full h-auto" />
           </div>
-          <div className="relative rounded-xl overflow-hidden border-2 border-secondary/30">
-            <img src={smartFridge} alt="BYOND Express Smart Fridges" className="w-full h-auto" />
-            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-background/90 to-transparent p-4">
-              <p className="text-sm font-medium text-center">AI-Powered Smart Fridges</p>
-            </div>
+          <div className="relative rounded-xl overflow-hidden border border-secondary/30">
+            <img src={retroDashboard} alt="Analytics Dashboard" className="w-full h-auto" />
           </div>
         </div>
       </div>

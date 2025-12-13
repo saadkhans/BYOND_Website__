@@ -1,42 +1,43 @@
 import { Card } from "@/components/ui/card";
-import { FileText, Video, HelpCircle, ArrowRight, Sparkles, Store } from "lucide-react";
+import { FileText, BookOpen, HelpCircle, ArrowRight, Video, Sparkles } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
+// todo: remove mock functionality - replace with real resources
 const resources = [
-  {
-    icon: Store,
-    type: "Product Guide",
-    title: "BYOND Emporium: Full Smart Store",
-    description: "Learn how our flagship indoor smart stores work, from entry to exit, and everything in between.",
-    readTime: "5 min read",
-  },
   {
     icon: FileText,
     type: "Case Study",
-    title: "BYOND Oasis: Outdoor Deployment",
-    description: "See how standalone outdoor kiosks bring autonomous retail to communities and public spaces.",
+    title: "Campus Store: 24/7 Student Convenience",
+    description: "How a major university increased late-night sales by 280% and improved student satisfaction with AI-powered autonomous retail.",
     readTime: "8 min read",
   },
   {
+    icon: BookOpen,
+    type: "Whitepaper",
+    title: "Vision AI for Retail: A Technical Deep Dive",
+    description: "Comprehensive overview of computer vision technology, neural network architectures, and edge computing in modern retail environments.",
+    readTime: "15 min read",
+  },
+  {
     icon: Video,
-    type: "Demo Video",
-    title: "BYOND Express: Smart Fridges in Action",
-    description: "Watch how our AI-powered smart fridges work in gyms, offices, and hotels around the region.",
-    readTime: "3 min watch",
+    type: "Webinar",
+    title: "Future of Retail: AI & Automation",
+    description: "Industry experts discuss trends in autonomous retail, customer expectations, and the technology driving the next decade of shopping.",
+    readTime: "45 min watch",
   },
   {
     icon: HelpCircle,
     type: "FAQ",
-    title: "Getting Started with BYOND",
-    description: "Common questions about implementation, the BYOND app, payment methods, and ongoing support.",
+    title: "Getting Started with Autonomous Retail",
+    description: "Common questions about implementation timelines, hardware requirements, ROI expectations, and ongoing support for your autonomous store.",
     readTime: "5 min read",
   },
 ];
 
-const highlights = [
-  { title: "Quick Installation", value: "2-4 weeks", trend: "From contract to launch" },
-  { title: "App Downloads", value: "iOS & Android", trend: "Available now" },
-  { title: "Support", value: "24/7", trend: "Always available" },
+const insights = [
+  { title: "AI Accuracy Rate", value: "99.5%", trend: "+2.3% YoY" },
+  { title: "Avg. Implementation", value: "4 weeks", trend: "50% faster" },
+  { title: "Customer Satisfaction", value: "94%", trend: "+12% vs traditional" },
 ];
 
 export default function Resources() {
@@ -61,23 +62,23 @@ export default function Resources() {
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
             <span className="glow-text">Resources &</span>{" "}
-            <span className="text-primary glow-text">Guides</span>
+            <span className="text-primary glow-text">Insights</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Explore our guides, case studies, and FAQs to learn more about 
-            BYOND's autonomous retail solutions.
+            Explore our library of case studies, whitepapers, and guides to learn 
+            more about AI-powered autonomous retail.
           </p>
         </div>
 
         <div className={`grid sm:grid-cols-3 gap-4 mb-12 stagger-children ${isVisible ? "visible" : ""}`}>
-          {highlights.map((highlight, index) => (
+          {insights.map((insight, index) => (
             <div
               key={index}
               className="p-4 rounded-xl bg-card/50 border border-border/50 backdrop-blur-sm text-center"
             >
-              <p className="text-2xl font-bold text-primary glow-text mb-1">{highlight.value}</p>
-              <p className="text-sm font-medium mb-1">{highlight.title}</p>
-              <p className="text-xs text-secondary">{highlight.trend}</p>
+              <p className="text-2xl font-bold text-primary glow-text mb-1">{insight.value}</p>
+              <p className="text-sm font-medium mb-1">{insight.title}</p>
+              <p className="text-xs text-secondary">{insight.trend}</p>
             </div>
           ))}
         </div>
@@ -109,7 +110,7 @@ export default function Resources() {
                     {resource.description}
                   </p>
                   <div className="flex items-center text-sm text-primary font-medium opacity-0 group-hover:opacity-100 transition-opacity">
-                    Learn More
+                    Read More
                     <ArrowRight className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" />
                   </div>
                 </div>
