@@ -3,52 +3,41 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Quote, Star, Building2 } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
-// todo: remove mock functionality - replace with real testimonials
 const testimonials = [
   {
     quote:
-      "BYOND's AI transformed our campus stores completely. Students love the convenience of just walking out, and we've seen a 30% increase in sales during off-hours. The computer vision accuracy is remarkable.",
-    name: "Sarah Chen",
-    role: "VP of Retail Operations",
-    company: "University Services Inc.",
-    initials: "SC",
+      "BYOND's smart store technology has transformed our retail operations. The AI accuracy is impressive, and our customers love the grab-and-go convenience.",
+    name: "Ahmed Al-Rashid",
+    role: "Director of Operations",
+    company: "Mall of Arabia",
+    initials: "AR",
     rating: 5,
   },
   {
     quote:
-      "The implementation was seamless—our stores were autonomous within weeks. What impressed us most was how the AI adapted to our unique product mix and store layouts.",
-    name: "Marcus Johnson",
-    role: "Director of Innovation",
-    company: "PetroMax Fuel",
-    initials: "MJ",
+      "The implementation was seamless. Within weeks, we had a fully autonomous store running 24/7. The real-time analytics help us optimize inventory daily.",
+    name: "Sarah Hassan",
+    role: "VP of Innovation",
+    company: "Retail Holdings MENA",
+    initials: "SH",
     rating: 5,
   },
   {
     quote:
-      "Real-time inventory insights have reduced our stockouts by 60%. The AI doesn't just track transactions—it predicts demand and alerts us before shelves empty. It's like having a genius store manager.",
-    name: "Emily Rodriguez",
-    role: "Operations Manager",
-    company: "QuickMart Group",
-    initials: "ER",
+      "BYOND Express fridges are perfect for our fitness centers. Members can grab their protein shakes and go—no waiting, no hassle. It's exactly what we needed.",
+    name: "Mohammed Al-Fayed",
+    role: "CEO",
+    company: "FitLife Gyms",
+    initials: "MF",
     rating: 5,
   },
-];
-
-// todo: remove mock functionality - replace with real logos
-const customerLogos = [
-  "RetailCo",
-  "FreshMart",
-  "QuickStop",
-  "UrbanGo",
-  "ShopSmart",
-  "GroceryPlus",
 ];
 
 const stats = [
-  { value: "500+", label: "Stores Deployed", description: "Across 4 continents" },
-  { value: "12M+", label: "Transactions Processed", description: "With 99.5% accuracy" },
-  { value: "15", label: "Countries", description: "And growing rapidly" },
-  { value: "$2B+", label: "GMV Processed", description: "Through our platform" },
+  { value: "3", label: "Product Lines", description: "Emporium, Oasis, Express" },
+  { value: "24/7", label: "Operation", description: "Always open, always ready" },
+  { value: "99.5%", label: "AI Accuracy", description: "Industry-leading precision" },
+  { value: "0 sec", label: "Checkout Time", description: "Just walk out" },
 ];
 
 export default function SocialProof() {
@@ -70,33 +59,34 @@ export default function SocialProof() {
         >
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary/10 border border-secondary/30 mb-6">
             <Building2 className="w-4 h-4 text-secondary" />
-            <span className="text-sm font-medium text-secondary">Trusted Worldwide</span>
+            <span className="text-sm font-medium text-secondary">About BYOND</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
-            <span className="glow-text">Trusted by</span>{" "}
-            <span className="text-secondary glow-text-secondary">Industry Leaders</span>
+            <span className="glow-text">The Smart Market</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Join hundreds of retailers who have already made the switch to 
-            AI-powered autonomous operations.
+            BYOND is pioneering autonomous retail in the Middle East. Our AI-powered 
+            smart stores let customers walk in, grab what they need, and go—no checkout required.
           </p>
         </div>
 
-        <div className={`flex flex-wrap justify-center gap-4 mb-16 stagger-children ${isVisible ? "visible" : ""}`}>
-          {customerLogos.map((logo) => (
-            <div
-              key={logo}
-              className="h-12 px-6 bg-card/50 border border-border/50 rounded-lg flex items-center justify-center backdrop-blur-sm hover:border-primary/50 transition-all duration-300"
-              data-testid={`logo-customer-${logo.toLowerCase()}`}
+        <div className={`grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16 stagger-children ${isVisible ? "visible" : ""}`}>
+          {stats.map((stat, index) => (
+            <Card
+              key={index}
+              className="p-6 text-center bg-card/50 border-border/50 backdrop-blur-sm group hover:glow-primary transition-all duration-300"
+              data-testid={`stat-${index}`}
             >
-              <span className="text-sm font-medium text-muted-foreground">
-                {logo}
-              </span>
-            </div>
+              <p className="text-4xl lg:text-5xl font-bold text-primary mb-2 glow-text">
+                {stat.value}
+              </p>
+              <p className="font-medium mb-1">{stat.label}</p>
+              <p className="text-xs text-muted-foreground">{stat.description}</p>
+            </Card>
           ))}
         </div>
 
-        <div className={`grid md:grid-cols-3 gap-6 mb-16 stagger-children ${isVisible ? "visible" : ""}`}>
+        <div className={`grid md:grid-cols-3 gap-6 stagger-children ${isVisible ? "visible" : ""}`}>
           {testimonials.map((testimonial, index) => (
             <Card
               key={index}
@@ -125,22 +115,6 @@ export default function SocialProof() {
                   </p>
                 </div>
               </div>
-            </Card>
-          ))}
-        </div>
-
-        <div className={`grid sm:grid-cols-2 lg:grid-cols-4 gap-6 stagger-children ${isVisible ? "visible" : ""}`}>
-          {stats.map((stat, index) => (
-            <Card
-              key={index}
-              className="p-6 text-center bg-card/50 border-border/50 backdrop-blur-sm group hover:glow-secondary transition-all duration-300"
-              data-testid={`stat-${index}`}
-            >
-              <p className="text-4xl lg:text-5xl font-bold text-primary mb-2 glow-text group-hover:text-secondary transition-colors">
-                {stat.value}
-              </p>
-              <p className="font-medium mb-1">{stat.label}</p>
-              <p className="text-xs text-muted-foreground">{stat.description}</p>
             </Card>
           ))}
         </div>

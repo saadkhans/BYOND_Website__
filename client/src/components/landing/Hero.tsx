@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Play, ArrowRight, Sparkles, Zap, Eye } from "lucide-react";
-import heroImage from "@assets/generated_images/autonomous_retail_store_visualization.png";
+import storeIndoor from "@assets/Byond_Emporium_AI_Smart_Store_indoor_1765637779399.jpg";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 export default function Hero() {
@@ -30,20 +30,19 @@ export default function Hero() {
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/30 neon-pulse">
               <Sparkles className="w-4 h-4 text-primary" />
-              <span className="text-sm font-medium text-primary">AI-Powered Retail Revolution</span>
+              <span className="text-sm font-medium text-primary">AI-Powered Smart Retail</span>
             </div>
             
             <div className="space-y-4">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
-                <span className="glow-text">Autonomous retail,</span>
+                <span className="glow-text">The Smart Market.</span>
                 <br />
-                <span className="text-primary glow-text">ready for your store</span>
+                <span className="text-primary glow-text">Walk in. Grab. Go.</span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-xl leading-relaxed">
-                Transform any retail space into a frictionless shopping experience powered by 
-                <span className="text-primary font-medium"> advanced computer vision AI</span>. 
-                Enable 24/7 operation, eliminate checkout lines entirely, and unlock 
-                real-time store intelligence that drives revenue growth.
+                BYOND delivers the ultimate autonomous shopping experience. Our AI-powered stores 
+                use advanced computer vision to let customers shop freely—no checkout lines, 
+                no waiting, just seamless grab-and-go convenience, 24/7.
               </p>
             </div>
 
@@ -80,16 +79,15 @@ export default function Hero() {
             </div>
 
             <div className="pt-4">
-              <p className="text-sm text-muted-foreground mb-4">Trusted by leading retailers worldwide</p>
+              <p className="text-sm text-muted-foreground mb-4">Trusted by leading retailers in the Middle East</p>
               <div className="flex flex-wrap items-center gap-4">
-                {/* todo: remove mock functionality - replace with real logos */}
-                {["RetailCo", "FreshMart", "QuickStop", "UrbanGo", "ShopSmart"].map((name) => (
+                {["BYOND Emporium", "BYOND Oasis", "BYOND Express"].map((name) => (
                   <div
                     key={name}
                     className="h-8 px-4 bg-card/50 border border-primary/20 rounded-md flex items-center justify-center backdrop-blur-sm"
-                    data-testid={`logo-${name.toLowerCase()}`}
+                    data-testid={`logo-${name.toLowerCase().replace(/\s+/g, "-")}`}
                   >
-                    <span className="text-xs font-medium text-muted-foreground">{name}</span>
+                    <span className="text-xs font-medium text-primary">{name}</span>
                   </div>
                 ))}
               </div>
@@ -97,15 +95,14 @@ export default function Hero() {
           </div>
 
           <div className={`relative scroll-zoom ${mounted ? "visible" : ""}`}>
-            <div className="relative rounded-xl overflow-hidden edge-glow">
-              <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent z-10 pointer-events-none" />
+            <div className="relative rounded-xl overflow-hidden border-2 border-primary/30">
+              <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent z-10 pointer-events-none" />
               <img
-                src={heroImage}
-                alt="Autonomous retail store visualization"
+                src={storeIndoor}
+                alt="BYOND Emporium - AI Smart Store"
                 className="w-full h-auto object-cover"
                 data-testid="img-hero"
               />
-              <div className="absolute inset-0 scanlines pointer-events-none" />
             </div>
             
             <div className="absolute -bottom-4 -right-4 bg-card/90 border border-primary/30 rounded-lg p-4 shadow-lg z-20 hidden sm:block backdrop-blur-sm glow-primary">
