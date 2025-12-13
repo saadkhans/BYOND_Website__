@@ -100,7 +100,7 @@ export default function Footer() {
               <img
                 src={byondLogo}
                 alt="BYOND"
-                className="h-10 w-auto"
+                className="h-12 w-auto object-contain"
               />
               <span className="font-bold text-xl glow-text">BYOND</span>
             </div>

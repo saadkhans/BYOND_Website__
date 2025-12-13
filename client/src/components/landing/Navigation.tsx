@@ -56,7 +56,7 @@ export default function Navigation() {
             <img
               src={byondLogo}
               alt="BYOND"
-              className="h-10 w-auto transition-all duration-300 group-hover:scale-105"
+              className="h-12 w-auto object-contain transition-all duration-300 group-hover:scale-105"
             />
             <span className="font-bold text-xl tracking-tight glow-text">BYOND</span>
           </a>
