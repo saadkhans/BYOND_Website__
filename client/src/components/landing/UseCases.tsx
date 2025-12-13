@@ -1,7 +1,20 @@
 import { useState } from "react";
 import { Card } from "@/components/ui/card";
-import { Store, GraduationCap, Fuel, Building2, Plane, ArrowRight, Sparkles } from "lucide-react";
+import { Store, GraduationCap, Fuel, Building2, Plane, Sparkles } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import convenienceImg from "@assets/generated_images/autonomous_convenience_store_interior.png";
+import campusImg from "@assets/generated_images/campus_autonomous_micro-market.png";
+import petrolImg from "@assets/generated_images/autonomous_petrol_station_store.png";
+import residentialImg from "@assets/generated_images/residential_tower_autonomous_retail.png";
+import transitImg from "@assets/generated_images/airport_autonomous_retail_terminal.png";
+
+const useCaseImages: Record<string, string> = {
+  convenience: convenienceImg,
+  campus: campusImg,
+  petrol: petrolImg,
+  residential: residentialImg,
+  transit: transitImg,
+};
 
 const useCases = [
   {
@@ -134,14 +147,13 @@ export default function UseCases() {
                   ))}
                 </div>
               </div>
-              <div className="h-64 rounded-xl bg-gradient-to-br from-primary/10 to-secondary/10 border border-border/50 flex items-center justify-center relative overflow-hidden">
-                <div className="absolute inset-0 retro-grid opacity-30" />
-                <div className="text-center z-10">
-                  <activeData.icon className="w-16 h-16 text-primary/50 mx-auto mb-4" />
-                  <p className="text-muted-foreground text-sm">
-                    [Custom illustration for {activeData.title}]
-                  </p>
-                </div>
+              <div className="h-64 md:h-80 rounded-xl overflow-hidden border border-primary/30 relative">
+                <img
+                  src={useCaseImages[activeData.id]}
+                  alt={activeData.title}
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent pointer-events-none" />
               </div>
             </div>
           </Card>
