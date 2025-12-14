@@ -8,14 +8,14 @@ const deployments = [
   {
     image: indoorStore,
     title: "Indoor Smart Market",
-    location: "Mall of Arabia, Riyadh",
-    description: "Premium autonomous shopping experience in a high-traffic mall environment",
+    location: "IN2 Fitness Zahrah Branch, Jeddah",
+    description: "Premium autonomous shopping experience integrated within a fitness facility",
   },
   {
     image: outdoorStore,
-    title: "24/7 Community Store",
-    location: "King Abdullah District, Jeddah",
-    description: "Round-the-clock convenience for the local community",
+    title: "Outdoor Flagship Store",
+    location: "PIF Project",
+    description: "Cutting-edge autonomous retail showcasing the future of convenience",
   },
 ];
 
