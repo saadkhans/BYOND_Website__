@@ -3,6 +3,7 @@ import Hero from "@/components/landing/Hero";
 import ValueProposition from "@/components/landing/ValueProposition";
 import HowItWorks from "@/components/landing/HowItWorks";
 import UseCases from "@/components/landing/UseCases";
+import Deployments from "@/components/landing/Deployments";
 import Benefits from "@/components/landing/Benefits";
 import Technology from "@/components/landing/Technology";
 import SocialProof from "@/components/landing/SocialProof";
@@ -18,6 +19,7 @@ export default function Home() {
         <ValueProposition />
         <HowItWorks />
         <UseCases />
+        <Deployments />
         <Benefits />
         <Technology />
         <SocialProof />
