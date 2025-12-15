@@ -1,6 +1,5 @@
 import { Card } from "@/components/ui/card";
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import { Quote, Star, Building2 } from "lucide-react";
+import { Building2 } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import neomLogo from "@assets/NEOM_1765789352056.png";
 import kaustLogo from "@assets/KAUST_1765789352056.png";
@@ -18,36 +17,6 @@ const customerLogos = [
   { name: "Emaar", logo: emaarLogo },
 ];
 
-// todo: remove mock functionality - replace with real testimonials
-const testimonials = [
-  {
-    quote:
-      "BYOND's AI transformed our campus stores completely. Students love the convenience of just walking out, and we've seen a 30% increase in sales during off-hours. The computer vision accuracy is remarkable.",
-    name: "Sarah Chen",
-    role: "VP of Retail Operations",
-    company: "University Services Inc.",
-    initials: "SC",
-    rating: 5,
-  },
-  {
-    quote:
-      "The implementation was seamless—our stores were autonomous within weeks. What impressed us most was how the AI adapted to our unique product mix and store layouts.",
-    name: "Marcus Johnson",
-    role: "Director of Innovation",
-    company: "PetroMax Fuel",
-    initials: "MJ",
-    rating: 5,
-  },
-  {
-    quote:
-      "Real-time inventory insights have reduced our stockouts by 60%. The AI doesn't just track transactions—it predicts demand and alerts us before shelves empty. It's like having a genius store manager.",
-    name: "Emily Rodriguez",
-    role: "Operations Manager",
-    company: "QuickMart Group",
-    initials: "ER",
-    rating: 5,
-  },
-];
 
 
 const stats = [
@@ -101,39 +70,6 @@ export default function SocialProof() {
                 className="max-h-14 max-w-full object-contain"
               />
             </div>
-          ))}
-        </div>
-
-        <div className={`grid md:grid-cols-3 gap-6 mb-16 stagger-children ${isVisible ? "visible" : ""}`}>
-          {testimonials.map((testimonial, index) => (
-            <Card
-              key={index}
-              className="p-6 bg-card/50 border-border/50 backdrop-blur-sm hover:border-primary/50 transition-all duration-300 group hover:glow-primary"
-              data-testid={`testimonial-${index}`}
-            >
-              <div className="flex items-center gap-1 mb-4">
-                {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-primary text-primary" />
-                ))}
-              </div>
-              <Quote className="w-8 h-8 text-primary/30 mb-4" />
-              <p className="text-muted-foreground mb-6 text-sm leading-relaxed">
-                "{testimonial.quote}"
-              </p>
-              <div className="flex items-center gap-3">
-                <Avatar className="border-2 border-primary/30">
-                  <AvatarFallback className="bg-primary/20 text-primary">
-                    {testimonial.initials}
-                  </AvatarFallback>
-                </Avatar>
-                <div>
-                  <p className="font-semibold text-sm">{testimonial.name}</p>
-                  <p className="text-xs text-muted-foreground">
-                    {testimonial.role}, {testimonial.company}
-                  </p>
-                </div>
-              </div>
-            </Card>
           ))}
         </div>
 
