@@ -1,6 +1,6 @@
 import { QrCode, Eye, LogOut, Sparkles } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
-import retroCheckout from "@assets/generated_images/retro_autonomous_checkout.png";
+import retroCheckout from "@assets/outdoor_1765794713664.jpg";
 
 const steps = [
   {
