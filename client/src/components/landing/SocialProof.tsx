@@ -20,10 +20,10 @@ const customerLogos = [
 
 
 const stats = [
-  { value: "500+", label: "Stores Deployed", description: "Across 4 continents" },
-  { value: "12M+", label: "Transactions Processed", description: "With 99.5% accuracy" },
-  { value: "15", label: "Countries", description: "And growing rapidly" },
-  { value: "$2B+", label: "GMV Processed", description: "Through our platform" },
+  { value: "30+", label: "Locations Deployed", description: "Across KSA" },
+  { value: "1M+", label: "Transactions Processed", description: "With 99.5% accuracy" },
+  { value: "4", label: "Major Cities Covered", description: "And expanding" },
+  { value: "700K+", label: "GMV Processed", description: "In 6 months" },
 ];
 
 export default function SocialProof() {
