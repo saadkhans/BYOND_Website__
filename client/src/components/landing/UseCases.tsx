@@ -2,11 +2,11 @@ import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Store, GraduationCap, Fuel, Building2, Plane, Sparkles } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
-import convenienceImg from "@assets/Convenience_stores_1765793908566.jpg";
-import campusImg from "@assets/Campuses_1765793908566.jpg";
-import petrolImg from "@assets/Petrol_stations_1765793908567.png";
-import residentialImg from "@assets/Residential_towers_1765793908566.jpg";
-import transitImg from "@assets/Airport_1765793908565.jpg";
+import convenienceImg from "@assets/generated_images/futuristic_autonomous_convenience_store.png";
+import campusImg from "@assets/generated_images/campus_autonomous_micro-market_kiosk.png";
+import petrolImg from "@assets/generated_images/autonomous_store_at_petrol_station.png";
+import residentialImg from "@assets/generated_images/residential_fitness_autonomous_retail.png";
+import transitImg from "@assets/generated_images/airport_autonomous_retail_store.png";
 
 const useCaseImages: Record<string, string> = {
   convenience: convenienceImg,
