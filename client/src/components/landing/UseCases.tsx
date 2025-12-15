@@ -147,13 +147,15 @@ export default function UseCases() {
                   ))}
                 </div>
               </div>
-              <div className="h-64 md:h-80 rounded-xl overflow-hidden border border-primary/30 relative">
+              <div className="h-72 md:h-96 rounded-xl overflow-hidden border border-primary/30 relative">
                 <img
                   src={useCaseImages[activeData.id]}
                   alt={activeData.title}
                   className="w-full h-full object-cover"
+                  style={{ imageRendering: "auto", WebkitBackfaceVisibility: "hidden" }}
+                  loading="eager"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/40 via-transparent to-transparent pointer-events-none" />
               </div>
             </div>
           </Card>
