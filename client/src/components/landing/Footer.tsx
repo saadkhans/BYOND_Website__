@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { ArrowRight, Mail, MapPin, Sparkles } from "lucide-react";
-import { SiLinkedin, SiX } from "react-icons/si";
+import { SiLinkedin, SiInstagram } from "react-icons/si";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import byondLogo from "@assets/byond_logo_transparent.png";
 
@@ -158,18 +158,22 @@ export default function Footer() {
           </p>
           <div className="flex items-center gap-4">
             <a
-              href="#"
+              href="https://www.linkedin.com/company/byondsa"
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-10 h-10 rounded-lg bg-card/50 border border-border/50 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-all duration-300"
               data-testid="link-social-linkedin"
             >
               <SiLinkedin className="w-5 h-5" />
             </a>
             <a
-              href="#"
+              href="https://www.instagram.com/byond.ksa/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-10 h-10 rounded-lg bg-card/50 border border-border/50 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-all duration-300"
-              data-testid="link-social-x"
+              data-testid="link-social-instagram"
             >
-              <SiX className="w-5 h-5" />
+              <SiInstagram className="w-5 h-5" />
             </a>
           </div>
         </div>
