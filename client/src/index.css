@@ -457,12 +457,24 @@
   transition: transform 0.1s ease;
 }
 
+.retro-cursor-particle {
+  position: fixed;
+  width: 3px;
+  height: 3px;
+  pointer-events: none;
+  z-index: 9997;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(135deg, #00bfff, #8a2be2);
+  box-shadow: 0 0 4px rgba(0, 191, 255, 0.6);
+}
+
 @media (hover: none) {
   * {
     cursor: auto !important;
   }
   .retro-cursor-glow,
-  .retro-cursor-core {
+  .retro-cursor-core,
+  .retro-cursor-particle {
     display: none;
   }
 }
