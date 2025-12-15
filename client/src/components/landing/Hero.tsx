@@ -75,9 +75,11 @@ export default function Hero() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </a>
               </Button>
-              <Button size="lg" variant="outline" className="border-primary/50 hover:bg-primary/10" data-testid="button-hero-action">
-                <Play className="mr-2 h-4 w-4" />
-                See Store in Action
+              <Button asChild size="lg" variant="outline" className="border-primary/50 hover:bg-primary/10" data-testid="button-hero-action">
+                <a href="https://youtube.com/shorts/GYVTezjqxjw?si=c0lYu3V8Wr4Y8eP_" target="_blank" rel="noopener noreferrer">
+                  <Play className="mr-2 h-4 w-4" />
+                  See Store in Action
+                </a>
               </Button>
             </div>
 
