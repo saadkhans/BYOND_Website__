@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Separator } from "@/components/ui/separator";
-import { ArrowRight, Mail, MapPin, Phone, Sparkles } from "lucide-react";
+import { ArrowRight, Mail, MapPin, Sparkles } from "lucide-react";
 import { SiLinkedin, SiX } from "react-icons/si";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import byondLogo from "@assets/byond_logo_transparent.png";
@@ -109,17 +109,13 @@ export default function Footer() {
               and how retailers operate. The future of retail is here.
             </p>
             <div className="space-y-2 text-sm text-muted-foreground">
-              <div className="flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-primary" />
-                <span>[Office address placeholder]</span>
+              <div className="flex items-start gap-2">
+                <MapPin className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
+                <span>2981, Ash Shati, Behind Kings road tower, Jeddah, KSA</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-primary" />
-                <span>contact@byond.com</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-primary" />
-                <span>[Phone number placeholder]</span>
+                <span>info@byond.sa</span>
               </div>
             </div>
           </div>
