@@ -18,10 +18,7 @@ const footerLinks = {
     { label: "Contact", href: "#contact" },
   ],
   resources: [
-    { label: "Case Studies", href: "#resources" },
-    { label: "Whitepapers", href: "#resources" },
-    { label: "Blog", href: "#blog" },
-    { label: "FAQ", href: "#faq" },
+    { label: "FAQ", href: "#resources" },
   ],
 };
 
