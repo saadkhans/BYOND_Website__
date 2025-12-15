@@ -69,9 +69,11 @@ export default function Hero() {
             </div>
 
             <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="glow-primary" data-testid="button-hero-demo">
-                Book a Demo
-                <ArrowRight className="ml-2 h-4 w-4" />
+              <Button asChild size="lg" className="glow-primary" data-testid="button-hero-demo">
+                <a href="https://calendar.app.google/eaufXVmthfypszxw7" target="_blank" rel="noopener noreferrer">
+                  Book a Demo
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </a>
               </Button>
               <Button size="lg" variant="outline" className="border-primary/50 hover:bg-primary/10" data-testid="button-hero-action">
                 <Play className="mr-2 h-4 w-4" />

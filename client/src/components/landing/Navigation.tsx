@@ -90,10 +90,13 @@ export default function Navigation() {
             </Button>
 
             <Button
+              asChild
               className="hidden sm:inline-flex glow-primary"
               data-testid="button-book-demo"
             >
-              Book a Demo
+              <a href="https://calendar.app.google/eaufXVmthfypszxw7" target="_blank" rel="noopener noreferrer">
+                Book a Demo
+              </a>
             </Button>
 
             <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
@@ -127,8 +130,10 @@ export default function Navigation() {
                     ))}
                   </div>
                   <div className="mt-auto p-4 border-t border-primary/20">
-                    <Button className="w-full glow-primary" data-testid="button-mobile-demo">
-                      Book a Demo
+                    <Button asChild className="w-full glow-primary" data-testid="button-mobile-demo">
+                      <a href="https://calendar.app.google/eaufXVmthfypszxw7" target="_blank" rel="noopener noreferrer">
+                        Book a Demo
+                      </a>
                     </Button>
                   </div>
                 </div>

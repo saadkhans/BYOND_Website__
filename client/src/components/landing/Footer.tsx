@@ -61,9 +61,11 @@ export default function Footer() {
               Book a personalized demo to see how BYOND's AI-powered autonomous retail 
               can revolutionize your stores.
             </p>
-            <Button size="lg" className="glow-primary" data-testid="button-footer-demo">
-              Book a Demo
-              <ArrowRight className="ml-2 h-4 w-4" />
+            <Button asChild size="lg" className="glow-primary" data-testid="button-footer-demo">
+              <a href="https://calendar.app.google/eaufXVmthfypszxw7" target="_blank" rel="noopener noreferrer">
+                Book a Demo
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </a>
             </Button>
           </div>
         </div>
