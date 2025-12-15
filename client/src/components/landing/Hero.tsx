@@ -6,11 +6,29 @@ import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 export default function Hero() {
   const [mounted, setMounted] = useState(false);
+  const [typedText, setTypedText] = useState("");
+  const fullText = "ready for your store";
   const { ref, isVisible } = useScrollAnimation();
 
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  useEffect(() => {
+    if (!mounted) return;
+    
+    let currentIndex = 0;
+    const typeInterval = setInterval(() => {
+      if (currentIndex <= fullText.length) {
+        setTypedText(fullText.slice(0, currentIndex));
+        currentIndex++;
+      } else {
+        clearInterval(typeInterval);
+      }
+    }, 80);
+
+    return () => clearInterval(typeInterval);
+  }, [mounted]);
 
   return (
     <section
@@ -37,7 +55,10 @@ export default function Hero() {
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
                 <span className="glow-text">Autonomous retail,</span>
                 <br />
-                <span className="text-primary glow-text">ready for your store</span>
+                <span className="text-primary glow-text">
+                  {typedText}
+                  <span className="inline-block w-[3px] h-[1em] bg-primary ml-1 align-middle animate-pulse" />
+                </span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-xl leading-relaxed">
                 Transform any retail space into a frictionless shopping experience powered by 
