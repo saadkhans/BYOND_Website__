@@ -1,5 +1,6 @@
 import { Card } from "@/components/ui/card";
-import { MapPin, Store, Sparkles } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import { MapPin, Store, Sparkles, ExternalLink } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import indoorStore from "@assets/Indoor_store_1765717102208.png";
 import outdoorStore from "@assets/outdoor_1765717102209.jpg";
@@ -19,15 +20,56 @@ const deployments = [
   },
 ];
 
-const locations = [
-  { name: "Riyadh - Mall of Arabia", lat: 24.7136, lng: 46.6753 },
-  { name: "Jeddah - King Abdullah District", lat: 21.5433, lng: 39.1728 },
-  { name: "Dubai - Business Bay", lat: 25.1850, lng: 55.2610 },
-  { name: "Abu Dhabi - Yas Island", lat: 24.4881, lng: 54.6072 },
+const storeLocations = [
+  {
+    name: "Byond Oasis AI Smart Store",
+    type: "Outdoor AI Store",
+    city: "Neom",
+    url: "https://share.google/WxNedWdwg06ebDpsl",
+    status: "Live",
+  },
+  {
+    name: "Byond Emporium AI Smart Store",
+    type: "Indoor AI Store",
+    city: "Jeddah",
+    url: "https://share.google/xzbsQbV8pJcOxmjkc",
+    status: "Live",
+  },
+  {
+    name: "Byond Emporium AI Smart Store",
+    type: "Indoor AI Store",
+    city: "Jeddah",
+    url: "https://share.google/LGepvsU1iC1aZG14X",
+    status: "Live",
+  },
+  {
+    name: "Byond Oasis AI Smart Store",
+    type: "Outdoor AI Store",
+    city: "Jeddah",
+    url: "https://share.google/bvClRZmgkCEKjNx53",
+    status: "Upcoming",
+  },
+  {
+    name: "Byond Emporium AI Smart Store",
+    type: "Indoor AI Store",
+    city: "Riyadh",
+    url: "https://share.google/l6oIOPISjyDPJ1Rb1",
+    status: "Upcoming",
+  },
+  {
+    name: "Byond Emporium AI Smart Store",
+    type: "Indoor AI Store",
+    city: "Riyadh",
+    url: "https://maps.app.goo.gl/vuhfJKrgC152bNs3A?g_st=iw",
+    status: "Upcoming",
+  },
 ];
 
 export default function Deployments() {
   const { ref, isVisible } = useScrollAnimation();
+
+  const liveLocations = storeLocations.filter((loc) => loc.status === "Live");
+  const upcomingLocations = storeLocations.filter((loc) => loc.status === "Upcoming");
 
   return (
     <section
@@ -53,7 +95,7 @@ export default function Deployments() {
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
             Experience BYOND's autonomous retail technology in action at our live 
-            locations across the Middle East.
+            locations across Saudi Arabia.
           </p>
         </div>
 
@@ -88,36 +130,77 @@ export default function Deployments() {
           <Card className="p-6 bg-card/50 border-primary/30 backdrop-blur-sm">
             <div className="flex items-center gap-2 mb-6">
               <Sparkles className="w-5 h-5 text-primary" />
-              <h3 className="text-lg font-semibold glow-text">Global Presence</h3>
+              <h3 className="text-lg font-semibold glow-text">Store Locations</h3>
             </div>
             
-            <div className="relative h-64 md:h-80 rounded-xl overflow-hidden bg-muted/30 border border-border/50">
-              <div className="absolute inset-0 retro-grid opacity-20" />
-              
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-center">
-                  <div className="w-16 h-16 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4 glow-primary">
-                    <MapPin className="w-8 h-8 text-primary" />
-                  </div>
-                  <p className="text-muted-foreground mb-4">Interactive map coming soon</p>
-                  
-                  <div className="grid grid-cols-2 gap-4 max-w-md mx-auto">
-                    {locations.map((loc, i) => (
-                      <div
-                        key={i}
-                        className="flex items-center gap-2 px-3 py-2 rounded-lg bg-card/80 border border-primary/20 text-sm"
-                      >
-                        <div className="w-2 h-2 rounded-full bg-secondary animate-pulse" />
-                        <span className="text-muted-foreground truncate">{loc.name}</span>
+            <div className="relative h-64 md:h-80 rounded-xl overflow-hidden border border-border/50 mb-6">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3710.8584850456843!2d39.1728!3d21.5433!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDMyJzM1LjkiTiAzOcKwMTAnMjIuMSJF!5e0!3m2!1sen!2s!4v1702656000000!5m2!1sen!2s"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="BYOND Store Locations"
+                className="rounded-xl"
+              />
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-6">
+              <div>
+                <h4 className="text-sm font-semibold text-secondary mb-3 flex items-center gap-2">
+                  <div className="w-2 h-2 rounded-full bg-green-500" />
+                  Live Stores ({liveLocations.length})
+                </h4>
+                <div className="space-y-2">
+                  {liveLocations.map((loc, i) => (
+                    <a
+                      key={i}
+                      href={loc.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-between gap-2 px-3 py-2 rounded-lg bg-card/80 border border-green-500/30 text-sm group hover:border-green-500/60 transition-colors"
+                      data-testid={`location-live-${i}`}
+                    >
+                      <div className="flex-1 min-w-0">
+                        <p className="font-medium truncate">{loc.name}</p>
+                        <p className="text-xs text-muted-foreground">{loc.city} - {loc.type}</p>
                       </div>
-                    ))}
-                  </div>
+                      <ExternalLink className="w-4 h-4 text-muted-foreground group-hover:text-green-500 flex-shrink-0" />
+                    </a>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <h4 className="text-sm font-semibold text-primary mb-3 flex items-center gap-2">
+                  <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+                  Upcoming Stores ({upcomingLocations.length})
+                </h4>
+                <div className="space-y-2">
+                  {upcomingLocations.map((loc, i) => (
+                    <a
+                      key={i}
+                      href={loc.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-between gap-2 px-3 py-2 rounded-lg bg-card/80 border border-primary/20 text-sm group hover:border-primary/50 transition-colors"
+                      data-testid={`location-upcoming-${i}`}
+                    >
+                      <div className="flex-1 min-w-0">
+                        <p className="font-medium truncate">{loc.name}</p>
+                        <p className="text-xs text-muted-foreground">{loc.city} - {loc.type}</p>
+                      </div>
+                      <ExternalLink className="w-4 h-4 text-muted-foreground group-hover:text-primary flex-shrink-0" />
+                    </a>
+                  ))}
                 </div>
               </div>
             </div>
             
-            <p className="text-sm text-muted-foreground text-center mt-4">
-              {locations.length} active locations across the Middle East with more coming soon
+            <p className="text-sm text-muted-foreground text-center mt-6">
+              {storeLocations.length} locations across Saudi Arabia - Click on any location to view on Google Maps
             </p>
           </Card>
         </div>
