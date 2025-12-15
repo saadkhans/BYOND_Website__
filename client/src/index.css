@@ -112,9 +112,9 @@
   --popover: 222 40% 14%;
   --popover-foreground: 0 0% 98%;
   --popover-border: 260 30% 20%;
-  --primary: 201.9deg 55.26% 55.29%;
+  --primary: 210.91deg 52.8% 49.02%;
   --primary-foreground: 0 0% 100%;
-  --secondary: 185 90% 50%;
+  --secondary: 189.39deg 60.21% 62.55%;
   --secondary-foreground: 222 47% 8%;
   --muted: 222 30% 18%;
   --muted-foreground: 0 0% 70%;
@@ -167,6 +167,9 @@
   /* Fallback for older browsers */
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --font-mono: 'Roboto Mono', monospace;
+  --font-sans: 'Roboto Mono', monospace;
+  --font-serif: 'Roboto Mono', monospace;
 }
 
 @layer base {
