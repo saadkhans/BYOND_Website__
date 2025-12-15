@@ -34,14 +34,13 @@ const testimonials = [
   },
 ];
 
-// todo: remove mock functionality - replace with real logos
 const customerLogos = [
-  "RetailCo",
-  "FreshMart",
-  "QuickStop",
-  "UrbanGo",
-  "ShopSmart",
-  "GroceryPlus",
+  "Neom",
+  "IN2 Fitness",
+  "Emaar",
+  "KAFD",
+  "KAUST",
+  "Effat University",
 ];
 
 const stats = [
