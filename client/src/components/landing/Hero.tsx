@@ -104,21 +104,6 @@ export default function Hero() {
               </Button>
             </div>
 
-            <div className="pt-4">
-              <p className="text-sm text-muted-foreground mb-4">Trusted by leading retailers worldwide</p>
-              <div className="flex flex-wrap items-center gap-4">
-                {/* todo: remove mock functionality - replace with real logos */}
-                {["RetailCo", "FreshMart", "QuickStop", "UrbanGo", "ShopSmart"].map((name) => (
-                  <div
-                    key={name}
-                    className="h-8 px-4 bg-card/50 border border-primary/20 rounded-md flex items-center justify-center backdrop-blur-sm"
-                    data-testid={`logo-${name.toLowerCase()}`}
-                  >
-                    <span className="text-xs font-medium text-muted-foreground">{name}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
           </div>
 
           <div className={`relative scroll-zoom ${mounted ? "visible" : ""}`}>
