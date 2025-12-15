@@ -1,4 +1,4 @@
-import { QrCode, Eye, LogOut, LineChart, Sparkles } from "lucide-react";
+import { QrCode, Eye, LogOut, Sparkles } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import retroCheckout from "@assets/generated_images/retro_autonomous_checkout.png";
 
@@ -20,12 +20,6 @@ const steps = [
     title: "Walk Out",
     description: "Simply leave the store. Payment processes automatically through the linked payment method. Receipt sent instantly to phone.",
     detail: "Average checkout time: 0 seconds. No lines, no waiting, ever.",
-  },
-  {
-    icon: LineChart,
-    title: "Operate & Optimize",
-    description: "Access your AI-powered analytics dashboard for real-time insights on sales, inventory levels, and customer behavior patterns.",
-    detail: "Machine learning recommendations help optimize store layout and inventory.",
   },
 ];
 
@@ -56,7 +50,7 @@ export default function HowItWorks() {
             <span className="text-secondary glow-text-secondary">Works</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Four simple steps to frictionless shopping. Our AI technology handles the complexity 
+            Three simple steps to frictionless shopping. Our AI technology handles the complexity 
             so your customers enjoy the most seamless retail experience possible.
           </p>
         </div>
