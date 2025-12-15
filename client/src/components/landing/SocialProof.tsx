@@ -9,12 +9,12 @@ import kafdLogo from "@assets/kafd_1765789352056.png";
 import emaarLogo from "@assets/Emaar-Properties-Logo_1765789352056.png";
 
 const customerLogos = [
-  { name: "Neom", logo: neomLogo },
-  { name: "KAUST", logo: kaustLogo },
-  { name: "IN2 Fitness", logo: in2Logo },
-  { name: "Effat University", logo: effatLogo },
-  { name: "KAFD", logo: kafdLogo },
-  { name: "Emaar", logo: emaarLogo },
+  { name: "Neom", logo: neomLogo, invert: false },
+  { name: "KAUST", logo: kaustLogo, invert: false },
+  { name: "IN2 Fitness", logo: in2Logo, invert: false },
+  { name: "Effat University", logo: effatLogo, invert: false },
+  { name: "KAFD", logo: kafdLogo, invert: false },
+  { name: "Emaar", logo: emaarLogo, invert: true },
 ];
 
 
@@ -67,7 +67,7 @@ export default function SocialProof() {
               <img 
                 src={customer.logo} 
                 alt={customer.name} 
-                className="max-h-14 max-w-full object-contain"
+                className={`max-h-14 max-w-full object-contain ${customer.invert ? "invert" : ""}`}
               />
             </div>
           ))}
