@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { Separator } from "@/components/ui/separator";
 import { ArrowRight, Mail, MapPin, Sparkles } from "lucide-react";
 import { SiLinkedin, SiX } from "react-icons/si";
@@ -46,9 +45,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div
           ref={ref}
-          className={`grid lg:grid-cols-2 gap-12 lg:gap-20 mb-16 scroll-animate ${isVisible ? "visible" : ""}`}
+          className={`mb-16 scroll-animate ${isVisible ? "visible" : ""}`}
         >
-          <div>
+          <div className="text-center max-w-2xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/30 mb-6 neon-pulse">
               <Sparkles className="w-4 h-4 text-primary" />
               <span className="text-sm font-medium text-primary">Get Started Today</span>
@@ -66,24 +65,6 @@ export default function Footer() {
               Book a Demo
               <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
-          </div>
-
-          <div className="bg-card/50 border border-border/50 rounded-xl p-6 backdrop-blur-sm">
-            <h3 className="font-semibold mb-4">Stay Updated</h3>
-            <p className="text-muted-foreground text-sm mb-4">
-              Get the latest insights on AI-powered autonomous retail delivered to your inbox.
-            </p>
-            <div className="flex gap-2">
-              <Input
-                type="email"
-                placeholder="Enter your email"
-                className="flex-1 bg-background/50 border-primary/30"
-                data-testid="input-newsletter-email"
-              />
-              <Button className="glow-primary" data-testid="button-newsletter-subscribe">
-                Subscribe
-              </Button>
-            </div>
           </div>
         </div>
 
