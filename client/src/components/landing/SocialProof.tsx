@@ -2,6 +2,8 @@ import { Card } from "@/components/ui/card";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Quote, Star, Building2 } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import logoBanner from "@assets/image_1765788834544.png";
+import emaarLogo from "@assets/Emaar-Properties-Logo_1765788932152.png";
 
 // todo: remove mock functionality - replace with real testimonials
 const testimonials = [
@@ -34,14 +36,6 @@ const testimonials = [
   },
 ];
 
-const customerLogos = [
-  "Neom",
-  "IN2 Fitness",
-  "Emaar",
-  "KAFD",
-  "KAUST",
-  "Effat University",
-];
 
 const stats = [
   { value: "500+", label: "Stores Deployed", description: "Across 4 continents" },
@@ -81,18 +75,27 @@ export default function SocialProof() {
           </p>
         </div>
 
-        <div className={`flex flex-wrap justify-center gap-4 mb-16 stagger-children ${isVisible ? "visible" : ""}`}>
-          {customerLogos.map((logo) => (
-            <div
-              key={logo}
-              className="h-12 px-6 bg-card/50 border border-border/50 rounded-lg flex items-center justify-center backdrop-blur-sm hover:border-primary/50 transition-all duration-300"
-              data-testid={`logo-customer-${logo.toLowerCase()}`}
-            >
-              <span className="text-sm font-medium text-muted-foreground">
-                {logo}
-              </span>
-            </div>
-          ))}
+        <div className={`flex flex-col items-center gap-6 mb-16 stagger-children ${isVisible ? "visible" : ""}`}>
+          <div 
+            className="w-full max-w-4xl rounded-lg overflow-hidden"
+            data-testid="logo-banner-main"
+          >
+            <img 
+              src={logoBanner} 
+              alt="Our Partners: Neom, KAUST, IN2 Fitness, Effat University, KAFD" 
+              className="w-full h-auto object-contain"
+            />
+          </div>
+          <div 
+            className="h-16 px-8 bg-card/50 border border-border/50 rounded-lg flex items-center justify-center backdrop-blur-sm hover:border-primary/50 transition-all duration-300"
+            data-testid="logo-customer-emaar"
+          >
+            <img 
+              src={emaarLogo} 
+              alt="Emaar Properties" 
+              className="h-10 w-auto object-contain brightness-0 invert"
+            />
+          </div>
         </div>
 
         <div className={`grid md:grid-cols-3 gap-6 mb-16 stagger-children ${isVisible ? "visible" : ""}`}>
