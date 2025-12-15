@@ -13,7 +13,7 @@ const customerLogos = [
   { name: "KAUST", logo: kaustLogo, invert: false },
   { name: "IN2 Fitness", logo: in2Logo, invert: false },
   { name: "Effat University", logo: effatLogo, invert: false },
-  { name: "KAFD", logo: kafdLogo, invert: false },
+  { name: "KAFD", logo: kafdLogo, invert: true },
   { name: "Emaar", logo: emaarLogo, invert: true },
 ];
 
