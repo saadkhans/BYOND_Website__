@@ -61,13 +61,13 @@ export default function SocialProof() {
           {customerLogos.map((customer) => (
             <div
               key={customer.name}
-              className="h-20 w-40 px-4 flex items-center justify-center hover:scale-105 transition-all duration-300"
+              className="h-20 w-40 px-4 bg-card/30 backdrop-blur-sm border border-border/30 rounded-lg flex items-center justify-center hover:scale-105 hover:bg-card/50 transition-all duration-300"
               data-testid={`logo-customer-${customer.name.toLowerCase().replace(/\s+/g, '-')}`}
             >
               <img 
                 src={customer.logo} 
                 alt={customer.name} 
-                className="max-h-14 max-w-full object-contain brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
+                className="max-h-14 max-w-full object-contain"
               />
             </div>
           ))}
