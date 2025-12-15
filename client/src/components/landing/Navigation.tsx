@@ -9,10 +9,11 @@ const navLinks = [
   { label: "Solution", href: "#solution" },
   { label: "How It Works", href: "#how-it-works" },
   { label: "Use Cases", href: "#use-cases" },
+  { label: "Deployments", href: "#deployments" },
   { label: "Benefits", href: "#benefits" },
   { label: "Technology", href: "#technology" },
-  { label: "Resources", href: "#resources" },
   { label: "About", href: "#about" },
+  { label: "FAQ", href: "#resources" },
   { label: "Contact", href: "#contact" },
 ];
 
