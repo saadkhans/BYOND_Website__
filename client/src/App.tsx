@@ -6,12 +6,14 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { RetroCursor } from "@/components/RetroCursor";
 import Home from "@/pages/home";
+import AutonomousRetailSaudiArabia from "@/pages/autonomous-retail-saudi-arabia";
 import NotFound from "@/pages/not-found";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/autonomous-retail-saudi-arabia" component={AutonomousRetailSaudiArabia} />
       <Route component={NotFound} />
     </Switch>
   );

@@ -3,6 +3,7 @@ import { Separator } from "@/components/ui/separator";
 import { ArrowRight, Mail, MapPin, Sparkles } from "lucide-react";
 import { SiLinkedin, SiInstagram } from "react-icons/si";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import { Link } from "wouter";
 import byondLogo from "@assets/byond_logo_transparent.png";
 
 const footerLinks = {
@@ -18,6 +19,7 @@ const footerLinks = {
   ],
   resources: [
     { label: "FAQ", href: "#resources" },
+    { label: "Autonomous Retail in Saudi Arabia", href: "/autonomous-retail-saudi-arabia", isRoute: true },
   ],
 };
 
@@ -137,13 +139,23 @@ export default function Footer() {
             <ul className="space-y-2">
               {footerLinks.resources.map((link) => (
                 <li key={link.label}>
-                  <button
-                    onClick={() => scrollToSection(link.href)}
-                    className="text-sm text-muted-foreground hover:text-primary transition-colors"
-                    data-testid={`link-footer-${link.label.toLowerCase().replace(/\s+/g, "-")}`}
-                  >
-                    {link.label}
-                  </button>
+                  {"isRoute" in link && link.isRoute ? (
+                    <Link
+                      href={link.href}
+                      className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                      data-testid={`link-footer-${link.label.toLowerCase().replace(/\s+/g, "-")}`}
+                    >
+                      {link.label}
+                    </Link>
+                  ) : (
+                    <button
+                      onClick={() => scrollToSection(link.href)}
+                      className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                      data-testid={`link-footer-${link.label.toLowerCase().replace(/\s+/g, "-")}`}
+                    >
+                      {link.label}
+                    </button>
+                  )}
                 </li>
               ))}
             </ul>

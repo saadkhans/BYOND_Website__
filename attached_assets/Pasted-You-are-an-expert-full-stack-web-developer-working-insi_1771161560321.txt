@@ -1,0 +1,169 @@
+You are an expert full-stack web developer working inside an existing website codebase. Your task is to add a new SEO landing page to the BYOND website.
+
+Goal:
+Create a high-ranking SEO landing page at this route:
+  /autonomous-retail-saudi-arabia
+
+Tech constraints:
+- Use the existing project stack and conventions (do not introduce a new framework).
+- Reuse the site’s existing layout/header/footer components.
+- Keep styles consistent with the current design system (use existing CSS/Tailwind classes/components).
+- Do not break existing routes. Do not refactor unrelated files.
+
+Page requirements:
+1) Page content
+- Add an H1: "Autonomous Retail Technology in Saudi Arabia"
+- Add sections and copy exactly as provided below in the “PAGE COPY” section.
+- Add a CTA section at the bottom: "Partner With BYOND" with a button linking to the existing contact route (if unknown, link to /contact, otherwise match the site’s current contact path).
+- Add an FAQ section using semantic HTML (accordion if the site already has one, otherwise simple <details> elements).
+
+2) SEO requirements
+- Set <title>: "Autonomous Retail Technology in Saudi Arabia | BYOND"
+- Set meta description (exact): "BYOND deploys AI-powered autonomous cashierless smart stores in Saudi Arabia. 24/7 retail solutions using AI vision, sensors, and secure digital payments."
+- Add canonical tag for: https://byond.sa/autonomous-retail-saudi-arabia
+- Add Open Graph + Twitter tags (title/description/url).
+- Add structured data (JSON-LD) for:
+  a) Organization (use existing site values if present; otherwise keep minimal placeholders and mark TODO)
+  b) FAQPage schema based on the FAQ items below.
+
+3) Images
+- I will provide images. Create an /assets (or existing static folder) location reference and wire image components/placeholders.
+- Add an image hero near the top and 3 supporting images in the body.
+- Use alt text that supports SEO. Use these exact alt texts:
+  - "BYOND autonomous cashierless store in Saudi Arabia"
+  - "AI smart store technology in KSA"
+  - "Autonomous retail smart store interior in Saudi Arabia"
+  - "BYOND Express AI smart fridge in Saudi Arabia"
+- Use responsive images if the codebase already supports it.
+- Provide a clear TODO list indicating where I should drop the images and what filenames you expect.
+
+4) Internal linking
+- Add links from this page to existing relevant pages (Solutions/Products/About/Contact) using current routes.
+- Also add one internal link from an existing high-traffic page (homepage or solutions page) to this new page, using anchor text:
+  "Autonomous Retail in Saudi Arabia"
+Make this change minimal and consistent.
+
+5) Performance & accessibility
+- Ensure good Lighthouse basics: semantic headings, no layout shift for images (set width/height or aspect ratio), accessible buttons, proper contrast.
+
+Deliverables:
+- Commit-ready code changes only.
+- List all files changed.
+- Provide instructions to run/build and verify the route locally.
+
+PAGE COPY (use as-is, you may adjust only for HTML formatting and minor punctuation, but do not change meaning):
+
+HERO INTRO:
+"Saudi Arabia is entering a new era of retail innovation. Autonomous retail technology is transforming how people shop, and BYOND is leading the commercial deployment of fully autonomous, AI-powered smart stores across the Kingdom.
+
+BYOND designs, deploys, and operates 24/7 cashierless retail environments powered by artificial intelligence, IoT sensors, secure tokenized payments, and real-time analytics."
+
+SECTION: What Is Autonomous Retail?
+"Autonomous retail is a store format that allows customers to:
+• Scan to enter
+• Pick up products
+• Walk out without checkout lines
+• Be charged automatically
+
+There are no cashiers and no manual barcode scanning.
+
+The system uses AI vision and sensor technology to detect products taken from shelves and automatically processes secure digital payments when the customer exits."
+
+SECTION: How Autonomous Store Technology Works
+"BYOND smart stores operate using:
+• AI-powered product detection
+• Cloud-based inventory management
+• Secure tokenized payment integration
+• Real-time sales analytics
+• Remote monitoring and system management
+
+This enables:
+• 24/7 unmanned operation
+• Lower operational costs
+• Real-time inventory visibility
+• Reduced shrinkage
+• Data-driven retail performance"
+
+SECTION: BYOND Autonomous Retail Formats
+"BYOND offers multiple smart retail formats across Saudi Arabia:"
+
+Subsections:
+"BYOND Oasis
+Outdoor autonomous retail units designed for compounds, campuses, and commercial districts."
+
+"BYOND Emporium
+Indoor AI-powered micro-stores suitable for offices, residential towers, and high-traffic environments."
+
+"BYOND Express
+AI smart fridges with controlled access and automated billing."
+
+"BYOND Fitness
+Autonomous supplement retail stores designed for gyms and wellness facilities."
+
+SECTION: Why Autonomous Retail Matters in Saudi Arabia
+"Saudi Arabia is rapidly advancing digital transformation under Vision 2030. Autonomous retail technology supports:
+• AI adoption across industries
+• Smart city development
+• Contactless payment growth
+• 24/7 convenience infrastructure
+• Operational efficiency in retail
+
+As consumer expectations shift toward speed and convenience, autonomous store technology is becoming a critical next step in the evolution of Saudi retail."
+
+SECTION: BYOND’s Role in Saudi Autonomous Retail
+"BYOND is a Saudi-founded AI retail technology company commercially deploying fully autonomous smart stores in the Kingdom.
+
+Unlike self-checkout systems or vending machines, BYOND operates fully cashierless environments where:
+• Entry is digitally controlled
+• Products are automatically detected
+• Payment is processed without traditional checkout
+
+BYOND’s Smart Retail-as-a-Service model allows property owners, gyms, universities, and developers to deploy autonomous stores without upfront retail complexity."
+
+SECTION: Benefits of AI Smart Stores in KSA
+"Autonomous retail provides measurable advantages:
+• Reduced manpower dependency
+• Lower operating costs
+• 24/7 availability
+• Higher retail efficiency
+• Improved customer convenience
+• Real-time business intelligence
+
+For developers and property operators, autonomous stores increase retail value without requiring large physical footprints or staffing structures."
+
+SECTION: Frequently Asked Questions
+FAQ 1:
+Q: "Are there autonomous stores in Saudi Arabia?"
+A: "Yes. Fully autonomous AI-powered retail stores are now operating in Saudi Arabia, enabling cashierless shopping experiences through digital entry and automated payment processing."
+
+FAQ 2:
+Q: "What is the difference between self-checkout and autonomous retail?"
+A: "Self-checkout requires customers to scan items manually. Autonomous retail uses AI and sensors to detect products automatically, eliminating the checkout process entirely."
+
+FAQ 3:
+Q: "Is autonomous retail secure?"
+A: "Yes. BYOND integrates secure tokenized payment systems and encrypted cloud infrastructure to ensure safe and compliant transactions."
+
+FAQ 4:
+Q: "Can autonomous stores operate 24/7?"
+A: "Yes. Autonomous stores are designed for continuous operation without the need for on-site staff."
+
+SECTION: The Future of Retail in Saudi Arabia
+"Autonomous retail technology represents the next evolution of smart infrastructure in the Kingdom.
+
+As AI, IoT, and digital payments continue expanding, Saudi Arabia is positioned to become a regional leader in intelligent retail ecosystems.
+
+BYOND is committed to advancing this transformation by scaling fully autonomous, AI-powered smart stores across Saudi Arabia and the GCC."
+
+CTA SECTION: Partner With BYOND
+"If you are a property developer, gym operator, university, real estate company, or commercial landlord looking to introduce autonomous retail technology in Saudi Arabia, contact BYOND to explore deployment opportunities."
+
+Button text: "Talk to BYOND"
+
+Extra checks:
+- If the site uses Next.js, use next/head for meta tags and next/image for images.
+- If the site uses React Router, add a route and component.
+- If the site uses server-side templates, add the page template and route accordingly.
+- Use existing linting/formatting.
+
+Start by inspecting the repository to determine the stack and routing approach, then implement accordingly.
